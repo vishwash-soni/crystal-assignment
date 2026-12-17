@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root { color-scheme: dark; }
+body { @apply bg-ink text-slate-100 font-sans; }
+@layer components {
+  .card { @apply rounded-xl bg-panel p-5; }
+  .field { @apply w-full rounded-lg border border-slate-600 bg-ink p-2.5; }
+  .btn { @apply rounded-lg bg-ice px-4 py-2 font-bold text-ink disabled:opacity-40; }
+  .btn-alt { @apply rounded-lg border border-ice px-4 py-2 text-ice disabled:opacity-40; }
+}
